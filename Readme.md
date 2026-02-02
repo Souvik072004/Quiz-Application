@@ -9,8 +9,6 @@ This is a web-based quiz application logic and UI built using Java SpringBoot my
   - [Prerequisites](#prerequisites)
   - [Installation](#installation)
   - [Usage](#usage)
-- [Contributing](#contributing)
-- [Contact](#contact)
 
 ## Features
 
@@ -39,7 +37,7 @@ These instructions will get you a copy of the project up and running on your loc
 1. Clone the repo :
 
    ```
-   git clone https://github.com/harshi404/java_fullstack.git
+   git clone https://github.com/Souvik072004/Quiz-Application
 
 2. Run phpmyadmin from wamp server and create a database
    
